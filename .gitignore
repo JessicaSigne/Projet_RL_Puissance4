@@ -1,0 +1,15 @@
+# Environnement Virtuel (Très lourd, ne jamais envoyer)
+venv/
+.env
+
+# Python (Fichiers temporaires de compilation)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Modèles et Données (Optionnel : si le fichier .pkl est trop gros pour GitHub)
+p4_qtable_final.pkl
+
+# Système
+.DS_Store
+Thumbs.db

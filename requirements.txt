@@ -1,0 +1,12 @@
+# --- Calcul numérique et matrices ---
+numpy>=1.24.0        # Manipulation de la grille 6x7 et calculs de victoire
+
+# --- Interface graphique ---
+pygame>=2.5.0        # Moteur pour l'affichage des jetons et de la grille
+
+# --- Analyse et Data Viz ---
+matplotlib>=3.8.0    # Visualisation de la convergence (Taux de victoire)
+pandas>=2.1.0        # Optionnel : pour manipuler l'historique des parties
+
+# --- Utilitaires ---
+tqdm>=4.66.0       # Optionnel : barre de progression pour les 200k+ épisodes
